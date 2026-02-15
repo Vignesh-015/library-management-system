@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Library Librarian</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blur"></div>
+    <div class="container">
+        <header>
+            <h1>AI Librarian</h1>
+            <p>Ask anything about our collection. Powered by RAG.</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="query-input" placeholder="e.g., 'Do you have books on coding best practices?'"
+                    spellcheck="false">
+                <button id="search-btn">Ask</button>
+            </div>
+
+            <div id="loading" class="hidden">Thinking...</div>
+
+            <div id="results-area" class="hidden">
+                <div class="ai-answer">
+                    <h2>Librarian's Answer:</h2>
+                    <p id="ai-text"></p>
+                </div>
+
+                <div class="source-books">
+                    <h3>Relevant Sources:</h3>
+                    <div id="book-cards"></div>
+                </div>
+            </div>
+
+            <hr style="margin: 3rem 0; border: 0; border-top: 1px solid var(--border-color);">
+
+            <div class="add-book-section">
+                <h2>Add a New Book</h2>
+                <div class="add-form">
+                    <input type="text" id="new-title" placeholder="Title">
+                    <input type="text" id="new-author" placeholder="Author">
+                    <textarea id="new-desc" placeholder="Review/Description (important for RAG)" rows="3"></textarea>
+                    <button id="add-btn">Add to Library</button>
+                    <p id="add-status" class="hidden"></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Simple RAG System Demo</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
